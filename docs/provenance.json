@@ -1,0 +1,193 @@
+{
+  "library": "libOpenMesh",
+  "version": "1.0.0",
+  "protocol": "OpenMesh Protocol Version 3.0",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "09ed2acab11a649090f6b7940075315ba54227c772821d3c490508a45b4e8eb8"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "3cd55a3a935ee46ee08e49a31c7d77705e1a493c4e58e00c4fab691760dd8be5"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "sha256": "7c6f7ae08e6b1e5f66035367298119234baade1dd23774b240ee85dd76e83f50"
+    },
+    {
+      "path": "FEATURES.md",
+      "sha256": "d35967fd0d6734bb3db991943e34c5574e98a10b3d16495e6115b1a895ebca81"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "709ab71915e2cec53bc23fac2537d47ecb860d99af509dcd3b985251d12b9f4d"
+    },
+    {
+      "path": "LICENSE-SPECIFICATIONS.md",
+      "sha256": "7dcec9b8b369486cff8fbfde04385a7b386ea7c66e8be2d3cf50bf2dc119393d"
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "907512a8e8b8e78f94219a0dbd1bba6a7636f4adc519c35d4bc4536353ca65da"
+    },
+    {
+      "path": "README.md",
+      "sha256": "f0b535d885250d75a42b023e2d607d239f8dbe2c56f274e22e8d81e10bc1f153"
+    },
+    {
+      "path": "SConscript",
+      "sha256": "923b04297fb7ea8d3325f7d73bf4c0fcc77a20c66c09621fd507427848c7373b"
+    },
+    {
+      "path": "cmake/OpenMeshSources.cmake",
+      "sha256": "8aee28ba4ec0a587857559c77f3e305d2bcca0ea70465ce40c8db6cdb096507f"
+    },
+    {
+      "path": "cmake/OpenMeshSources.list",
+      "sha256": "332928a42a8eba635ba58e26a26717cabb111650fa5a7ba2c1dd57bc64608488"
+    },
+    {
+      "path": "cmake/libopenmeshConfig.cmake.in",
+      "sha256": "0b4150a5b5867301795eb9b9f49ee1992adda46b2e993f1c289e496d9f93a695"
+    },
+    {
+      "path": "docs/package.md",
+      "sha256": "6b3351cf2bef76b9eafaf0a3cc2f8099dc383cff84c326b57d42ced5319cee67"
+    },
+    {
+      "path": "examples/basic/CMakeLists.txt",
+      "sha256": "8aa420b8ab23df53ee88bd6e33b6159f8842a28716525c51293079ae2bcbf2f5"
+    },
+    {
+      "path": "examples/basic/main.c",
+      "sha256": "506dd0d8df5e9d36de527a8e12a9d6ef26b6c21ddc3f6638d6ee8a3e42a95f53"
+    },
+    {
+      "path": "include/openmesh/openmesh.h",
+      "sha256": "a57c663f455dce7fa56de95e301adf4f569a2c8392c98cba3bb594add1e78c10"
+    },
+    {
+      "path": "spec/evidence.md",
+      "sha256": "4bdf1fc0d7ed63a6099898d1cc2325f767d3a365f936d26563cbc63a1f17e429"
+    },
+    {
+      "path": "spec/openmesh-specification.md",
+      "sha256": "2309acd00a1dd1afd05348f8d4ebdfaed5d86093bf65444ff49f210d68abc6a5"
+    },
+    {
+      "path": "src/mesh3_scan.c",
+      "sha256": "6a6d534844328a81afebaa561308af3f12bce0a6ba281436deede53c4cb01bd3"
+    },
+    {
+      "path": "src/mesh3_session.c",
+      "sha256": "c0c89ced86f33a155091b81285fcfe308a17c1721d8db2b772500bfb10d6a4b9"
+    },
+    {
+      "path": "src/mesh3_tx.c",
+      "sha256": "8f9707afda699d942c10345468c2b9789d654a1f0e29ed8ae6351a88fa2cd719"
+    },
+    {
+      "path": "src/mesh3_wire.c",
+      "sha256": "f8e264c6809aadb0d02feba4406f9c657b8c551b30e8acc5d0ac98ddf8a2545c"
+    },
+    {
+      "path": "src/openmesh.c",
+      "sha256": "a6444d1d0f78d56f598869fd386e845f929385ec58f0f41c82d5aec6e82da161"
+    },
+    {
+      "path": "src/openmesh_contract.h",
+      "sha256": "208faa2d3aef048e866e3bc38baad3a0fa4a93898db3cc22a712b1dd025e889d"
+    },
+    {
+      "path": "src/openmesh_internal.h",
+      "sha256": "9d53971679d6861a9de3dfecd0b511eed9dda9caa14537c41ab8fa362e046da7"
+    },
+    {
+      "path": "tests/Mesh3TestSources.cmake",
+      "sha256": "16608f9ac6829a35403088248e706d5e5d8405e8f11f8d7aaea4022d5d94f68a"
+    },
+    {
+      "path": "tests/assert_required_argument.c",
+      "sha256": "b77cc9827e668f1b0c1b54ae9bc561b74ce1fc5a539357b162d8113a791bf8ce"
+    },
+    {
+      "path": "tests/esp-idf/CMakeLists.txt",
+      "sha256": "37c371d4b128eeb136b90b90287ac22d0a285e9ca44beed4d805ad77b7ee7684"
+    },
+    {
+      "path": "tests/esp-idf/main/CMakeLists.txt",
+      "sha256": "8e1a3d7d0dfb7058ad48160edb945c499095bf8d345ebdf44958bd4149725df6"
+    },
+    {
+      "path": "tests/esp-idf/main/main.c",
+      "sha256": "b80ed256469abb7ea2bb5a7755d9018d3ea50b841bd13cb02d2c2397584314ab"
+    },
+    {
+      "path": "tests/esp-idf/sdkconfig.defaults",
+      "sha256": "f1e69f5efc1d2ac097b25181d023933fbb06a99346c6283d2c7cd16e1531c323"
+    },
+    {
+      "path": "tests/expect_assertion.cmake",
+      "sha256": "d76429c6bb572461b018966272dde4c1060e2b658709137844ee62bcddd2762d"
+    },
+    {
+      "path": "tests/public_compile.c",
+      "sha256": "b5612c5c8e4182254c6d6763ce8de7760764b494ac6f3f7daffdbc407d994442"
+    },
+    {
+      "path": "tests/qemu/an505.ld",
+      "sha256": "2e69fa1cd4899ee44a69ace44d364cd45acf5e74784c40e9fd072e29f9aa48b6"
+    },
+    {
+      "path": "tests/qemu/startup.c",
+      "sha256": "52fb10c3df1011cfd65fd0977b34496f1afd6cf5bd1a4f479b7fc2e6b68138f3"
+    },
+    {
+      "path": "tests/qemu/toolchain.cmake",
+      "sha256": "6cc9bdf0c342538549d76b1a22ce63d0e1277cb2dc57410d5b638e2f4c48b1e0"
+    },
+    {
+      "path": "tests/test_mesh3.c",
+      "sha256": "ffe6dbf7ccad5114e9086a4a621a4f3081ecb89c1d93de7be4092f5d3bd141cc"
+    },
+    {
+      "path": "tests/test_mesh3_relay.c",
+      "sha256": "ea9f8408d1b59457447c0dc4a71f8525797cbb8749a4e9b51609a2f4ec7ccd1b"
+    },
+    {
+      "path": "tests/test_mesh3_rx.c",
+      "sha256": "489e5929f110992d40c7c484bb8782f0519d99b50b4bf6d873e3e07a053706be"
+    },
+    {
+      "path": "tests/test_mesh3_session.c",
+      "sha256": "943f4f11527c933ad9a90c9c7c4a3ec3c4724d67a3137b872da7c8b00008848c"
+    },
+    {
+      "path": "tests/test_mesh3_support.c",
+      "sha256": "0ed779766b7d60e30120ea17503e8612d116c20a0891290b05051a20bb76b883"
+    },
+    {
+      "path": "tests/test_mesh3_support.h",
+      "sha256": "d307d0532e9502183b87e9e141ec5dd4ade89e9e1f78d92fe33d320d8fa0ca26"
+    },
+    {
+      "path": "tests/test_mesh3_topology.c",
+      "sha256": "ed99eadb961a6b223a510d8b0945dccea4bd39ea0e046c6c8260396c41e23ad4"
+    },
+    {
+      "path": "tests/test_mesh3_tx.c",
+      "sha256": "59c31b5b24d33aa34413f9db07306577d04b47f02eac6a3820474e67ff901540"
+    },
+    {
+      "path": "tests/test_mesh3_wire.c",
+      "sha256": "1d4914bc2015c01e6925004f0c6597346bb8d5b717a1c4e94e0f92d999986488"
+    },
+    {
+      "path": "tests/test_package.py",
+      "sha256": "36998ad8c62653177b50a21b45201767515c44eb59afa72d0916123dd6bc3e2a"
+    }
+  ],
+  "scope": "Package file digests exclude this manifest itself. No private source metadata is distributed.",
+  "tag": "1.0"
+}

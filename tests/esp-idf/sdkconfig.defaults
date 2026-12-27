@@ -1,0 +1,2 @@
+# The protocol fixtures keep several mesh states on the test task's stack.
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=65536

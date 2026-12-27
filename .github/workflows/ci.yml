@@ -1,0 +1,37 @@
+# SPDX-License-Identifier: MIT
+name: Build and test
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest]
+        assertions: ['OFF', 'ON']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: >-
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+          -DOPENMESH_ENABLE_PARAMETER_ASSERTIONS=${{ matrix.assertions }}
+      - name: Build
+        run: cmake --build build --parallel
+      - name: Protocol and contract tests
+        run: ctest --test-dir build --output-on-failure
+      - name: Installed C11 and C++11 consumers
+        run: python3 -m unittest discover -s tests -p test_package.py -v
+      - name: Install
+        run: cmake --install build --prefix "$RUNNER_TEMP/openmesh-install"
+      - name: External example
+        run: |
+          cmake -S examples/basic -B build-example -DCMAKE_PREFIX_PATH="$RUNNER_TEMP/openmesh-install"
+          cmake --build build-example
+          ./build-example/openmesh_example
